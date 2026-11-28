@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
+  "versionCode": 14,
   "versionName": "0.10.0",
   "apk": "https://raw.githubusercontent.com/BesimKa/besko-iptv-updates/main/BeskoIPTV-0.10.0.apk",
-  "notes": "Neues Logo, Netflix-/Google-Play-Taste umlegbar, Sprachen Balkan und Türkçe, Selbst-Update."
+  "notes": "Film und Serie wie bei YouTube (Spulen, Steuerleiste, Folgenreihe), größere Vorschau, EPG mit Programm-Raster, neues Logo, Tasten umlegbar, Sprachen Balkan und Türkçe."
 }
