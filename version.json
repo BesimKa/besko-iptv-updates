@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
+  "versionCode": 15,
   "versionName": "0.10.0",
   "apk": "https://raw.githubusercontent.com/BesimKa/besko-iptv-updates/main/BeskoIPTV-0.10.0.apk",
-  "notes": "Film und Serie wie bei YouTube (Spulen, Steuerleiste, Folgenreihe), größere Vorschau, EPG mit Programm-Raster, neues Logo, Tasten umlegbar, Sprachen Balkan und Türkçe."
+  "notes": "Playlist einfacher hinterlegen: Anbieter-Link wird erkannt (Xtream oder M3U), M3U mit EPG-Link, M3U-Datei vom USB-Stick. Zuletzt gewählte Playlist bleibt aktiv."
 }
