@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
+  "versionCode": 22,
   "versionName": "0.10.0",
   "apk": "https://raw.githubusercontent.com/BesimKa/besko-iptv-updates/main/BeskoIPTV-0.10.0.apk",
-  "notes": "Beschreibung im laufenden Film (OK → Beschreibung), Messung der OK-Taste unter Einstellungen → Fernbedienung. Dazu aus den Vorversionen: Aktualisieren mit Auswahl, Infoleiste 1 Sekunde, richtige Kategorie beim Zurückgehen, keine Suche nach der PIN."
+  "notes": "Kategorien verschieben (OK halten → Verschieben), angelernte Tasten löschen (Einstellungen → Fernbedienung, OK halten). Dazu aus Build 21: Beschreibung im laufenden Film (OK → Beschreibung)."
 }
