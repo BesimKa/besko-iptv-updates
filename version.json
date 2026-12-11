@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
+  "versionCode": 16,
   "versionName": "0.10.0",
   "apk": "https://raw.githubusercontent.com/BesimKa/besko-iptv-updates/main/BeskoIPTV-0.10.0.apk",
-  "notes": "Playlist einfacher hinterlegen: Anbieter-Link wird erkannt (Xtream oder M3U), M3U mit EPG-Link, M3U-Datei vom USB-Stick. Zuletzt gewählte Playlist bleibt aktiv."
+  "notes": "Menüs im Kreis (▲ oben → Schließen), ► im Vollbild zeigt das Programm, Export-Passwort freiwillig, Weiterschauen wird mit übertragen, Suchfeld-Fehler behoben, Suchverlauf."
 }
