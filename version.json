@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
+  "versionCode": 21,
   "versionName": "0.10.0",
   "apk": "https://raw.githubusercontent.com/BesimKa/besko-iptv-updates/main/BeskoIPTV-0.10.0.apk",
-  "notes": "Aktualisieren mit Auswahl, Tastenbelegung ohne „Öffnen“-Menü, Infoleiste 1 Sekunde, Rückkehr in die richtige Kategorie, keine Sprünge in die Suche nach der PIN. Dazu aus den Vorversionen: Menüs im Kreis, Programm im Vollbild, Export-Passwort freiwillig, Suchverlauf, Jugendschutz ohne Spuren."
+  "notes": "Beschreibung im laufenden Film (OK → Beschreibung), Messung der OK-Taste unter Einstellungen → Fernbedienung. Dazu aus den Vorversionen: Aktualisieren mit Auswahl, Infoleiste 1 Sekunde, richtige Kategorie beim Zurückgehen, keine Suche nach der PIN."
 }
