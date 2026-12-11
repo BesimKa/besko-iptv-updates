@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
+  "versionCode": 19,
   "versionName": "0.10.0",
   "apk": "https://raw.githubusercontent.com/BesimKa/besko-iptv-updates/main/BeskoIPTV-0.10.0.apk",
-  "notes": "Menüs im Kreis (▲ oben → Schließen), ► im Vollbild zeigt das Programm, kleine Infoleiste beim Umschalten, Export-Passwort freiwillig, Weiterschauen wird mit übertragen, Suchfeld-Fehler behoben, Suchverlauf, Jugendschutz ohne Spuren."
+  "notes": "Aktualisieren mit Auswahl (Alles, nur Sender, nur Filme und Serien), Tastenbelegung ohne „Öffnen“-Menü auf der Startseite, Infoleiste beim Umschalten nur 1 Sekunde. Dazu aus den Vorversionen: Menüs im Kreis, Programm im Vollbild, Export-Passwort freiwillig, Suchverlauf, Jugendschutz ohne Spuren."
 }
