@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
+  "versionCode": 18,
   "versionName": "0.10.0",
   "apk": "https://raw.githubusercontent.com/BesimKa/besko-iptv-updates/main/BeskoIPTV-0.10.0.apk",
-  "notes": "Menüs im Kreis (▲ oben → Schließen), ► im Vollbild zeigt das Programm, Export-Passwort freiwillig, Weiterschauen wird mit übertragen, Suchfeld-Fehler behoben, Suchverlauf. Jugendschutz hinterlässt beim Verlassen der App keine Spuren mehr."
+  "notes": "Menüs im Kreis (▲ oben → Schließen), ► im Vollbild zeigt das Programm, kleine Infoleiste beim Umschalten, Export-Passwort freiwillig, Weiterschauen wird mit übertragen, Suchfeld-Fehler behoben, Suchverlauf, Jugendschutz ohne Spuren."
 }
