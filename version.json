@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
+  "versionCode": 23,
   "versionName": "0.10.0",
   "apk": "https://raw.githubusercontent.com/BesimKa/besko-iptv-updates/main/BeskoIPTV-0.10.0.apk",
-  "notes": "Kategorien verschieben (OK halten → Verschieben), angelernte Tasten löschen (Einstellungen → Fernbedienung, OK halten). Dazu aus Build 21: Beschreibung im laufenden Film (OK → Beschreibung)."
+  "notes": "Spulen in Filmen und Serien nur mit schmaler Zeitleiste, Knöpfe erst nach OK. Dazu aus Build 22: Kategorien verschieben, angelernte Tasten löschen."
 }
